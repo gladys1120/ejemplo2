@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>practica fieldset</title>
+  <meta charset="UTF-8">
+  <style> 
+	h1 {color: #B618B9; text-align: center; )}
+	body { 
+	background-image:url("imagenesg/f3.jpg")}
+	
+	legend, h2 {color:#7F4A80}
+  </style>
+</head>
+<body>
+
+<form action="registrardatos.php" name="curriculum" method="post">
+
+  <h1>CURRICULUM VITAE </h1>
+  <img src="imagenesg/yo.png" alt="Mi foto GU">
+  <br>
+  <br>
+  <br>
+  <br>
+  <a name="datinf"></a>
+  <fieldset>
+  <legend> <h2>DATOS INFORMATIVOS <h2></legend>
+    Apellido y nombre:
+    <input type="text" name="nombre" value="INGRESE SUS APELLIDOS Y NOMBRES " size="30"><br>
+    Documento de identidad:
+    <input type="text" name="dni" size="8"><br>
+    Fecha de nacimiento:
+    <input type="text" name="fechanacimiento" value="dd/mm/aa" size="12"><br>
+    Dirección:
+    <input type="text" name="direccion  domiciliaria/ sector " size="40"><br>
+	Estado Civil:<br>
+	<input type="RADIO" name="op1" checked > SOLTERO  <br>
+	<input type="radio" name="op1" > CASADO  <br> 
+    <input type="radio" name="op1"  > DIVORCIADO	 <br>
+	TELEFONO:
+	<input type="text" name="telf" value="593-">
+	
+  </fieldset>
+  <fieldset>
+  <legend> <h2>NIVEL DE EDUCACION </h2> </legend>
+  ESTUDIOS  PRIMARIOS:
+  <input type="text" name="esc" size="30" selected> <br>
+  ESTUDIOS SECUNDARIOS
+  <input type="text" name="cole" size="30"> <br>
+  ESTUDIOS TERCIARIOS
+  <input type="text" name="univ" size="30"><br>
+  ESTUDIOS CUARTO NIVEL:
+  <input type="text" value="" name="" size="30"><br>
+  </fieldset>
+  <fieldset>
+    <legend> <h2>EXPERIENCIA LABORALES </h2></legend>
+    Nombre de la empresa:
+    <input type="text" name="nombreempresa" size="30"><br>
+    Actividad:
+    <input type="text" name="actividad" size="50"><br>
+    Dirección:
+    <input type="text" name="direccionempresa" size="30"><br>
+  </fieldset>
+  <fieldset>
+  <legend> OBERVACIONES </legend><br>
+  
+    <textarea name="comentarios" rows="5" cols="40">  DE SU OPINION PERSONAL </textarea>
+	
+  
+  </fieldset>
+  <input type="submit" value="Enviar">
+</form>
+</body>
+</html>
